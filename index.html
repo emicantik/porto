@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PF SMK ALHUDA - Precision in Motion</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&amp;family=Syne:wght@700;800&amp;family=JetBrains+Mono:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#1f0e13",
+                        "secondary": "#c3c6cf",
+                        "secondary-fixed": "#dfe2eb",
+                        "primary-fixed-dim": "#ffb1c3",
+                        "primary-container": "#ff4b89",
+                        "error-container": "#93000a",
+                        "outline-variant": "#5c3f45",
+                        "tertiary-fixed": "#ffd8e8",
+                        "tertiary-fixed-dim": "#f9b2d3",
+                        "tertiary": "#f9b2d3",
+                        "surface-container-lowest": "#19090d",
+                        "surface-variant": "#442f34",
+                        "on-error": "#690005",
+                        "secondary-fixed-dim": "#c3c6cf",
+                        "error": "#ffb4ab",
+                        "surface": "#1f0e13",
+                        "primary-fixed": "#ffd9e0",
+                        "inverse-on-surface": "#3f2b2f",
+                        "surface-container-highest": "#442f34",
+                        "primary": "#ffb1c3",
+                        "on-tertiary": "#4f1f3a",
+                        "on-secondary-fixed-variant": "#43474e",
+                        "surface-container-high": "#382529",
+                        "on-secondary-container": "#b5b8c1",
+                        "on-primary-fixed-variant": "#8f0041",
+                        "on-tertiary-fixed": "#360a24",
+                        "inverse-primary": "#bb0058",
+                        "on-primary-fixed": "#3f0019",
+                        "surface-container-low": "#28161b",
+                        "tertiary-container": "#bd7e9c",
+                        "secondary-container": "#454950",
+                        "on-primary-container": "#590026",
+                        "inverse-surface": "#fbdae0",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-fixed": "#181c22",
+                        "on-tertiary-fixed-variant": "#6a3651",
+                        "surface-dim": "#1f0e13",
+                        "surface-container": "#2d1a1f",
+                        "surface-bright": "#493338",
+                        "surface-tint": "#ffb1c3",
+                        "on-surface-variant": "#e5bcc4",
+                        "on-primary": "#66002c",
+                        "on-surface": "#fbdae0",
+                        "on-secondary": "#2d3137",
+                        "outline": "#ac878f",
+                        "on-tertiary-container": "#471933",
+                        "on-background": "#fbdae0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "container-max": "1440px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-xl": ["Syne"],
+                        "headline-md": ["Syne"],
+                        "headline-lg": ["Syne"],
+                        "label-caps": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Syne"],
+                        "body-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-xl": ["80px", { "lineHeight": "90px", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "headline-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-gradient {
+            background-image: linear-gradient(to right, #ffb1c3, #bd7e9c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(255, 75, 137, 0.5);
+            border-color: #ff4b89;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="bg-background/80 backdrop-blur-xl font-body-lg text-body-lg fixed top-0 w-full z-50 border-b border-white/10">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-xl text-headline-md text-primary tracking-tighter">
+                PF SMK ALHUDA
+            </div>
+<nav class="hidden md:flex space-x-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 active:scale-95 transition-transform" href="#showreel">Showreel</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 active:scale-95 transition-transform" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 active:scale-95 transition-transform" href="#portfolio">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:text-primary-container transition-all duration-300 active:scale-95 transition-transform" href="#testimonials">Testimonials</a>
+</nav>
+<button class="bg-gradient-to-r from-primary-container to-tertiary-container text-white px-6 py-3 rounded-full font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 transition-opacity glow-hover">
+                Get Started
+            </button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative pt-[180px] pb-[120px] px-margin-mobile md:px-margin-desktop min-h-[921px] flex items-center overflow-hidden">
+<!-- Abstract gradient background representing motion -->
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-lowest via-background to-[#2d0010] z-0"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80vw] h-[80vw] md:w-[40vw] md:h-[40vw] bg-primary-container/20 rounded-full blur-[100px] z-0 pointer-events-none"></div>
+<div class="max-w-container-max mx-auto w-full relative z-10 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="col-span-1 md:col-span-8 flex flex-col items-start justify-center">
+<h1 class="font-display-xl text-display-xl text-on-surface mb-6 leading-tight">
+                    Precision in <br/>
+<span class="text-gradient">Motion</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-10">
+                    Elevating brand narratives through high-fidelity motion graphics. We combine avant-garde aesthetics with technical precision to create digital movement that commands attention.
+                </p>
+<button class="flex items-center gap-4 bg-gradient-to-r from-primary-container to-tertiary-container text-white px-8 py-4 rounded-full font-label-caps text-label-caps uppercase tracking-widest hover:scale-105 transition-transform duration-300 glow-hover">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+                    Watch Showreel
+                </button>
+</div>
+<div class="hidden md:flex col-span-4 items-center justify-center relative perspective-1000">
+<div class="w-full aspect-[4/5] glass-card rounded-xl overflow-hidden relative transform rotate-y-[-15deg] rotate-x-[5deg] shadow-2xl">
+<img alt="Abstract 3D motion graphic visualization" class="w-full h-full object-cover opacity-80 mix-blend-luminosity" data-alt="A high-end 3D abstract motion graphic still, featuring sleek, glossy geometric shapes intersecting in a dark void. The scene is illuminated by vibrant neon fuchsia and deep purple lights, reflecting off the smooth surfaces to create a sense of dynamic movement and energy. The overall aesthetic is futuristic, cinematic, and perfectly aligned with a premium digital design studio's portfolio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQG3Zp1lMHqZrrKYepfxiyx1mn4gIYBLlxR9JZMHgQFaSrcPX7sArR7fER6NmbKY912NkJlmiuiUktbHn6EvG9Im6VJOVbiSuURgk4-wvqNrfz20IGj5D-IGOudWxIItajHq8KvNMffcVnQQpmvV1eAjsrKZZP1YUbcA56M4VFdEu3cqKQtzZ_u5yL0Ib1iJqvZSYrklZqWpEDq_qnjMUtlBYywRs_zghLh6nCSJBlMLD-fMMFfLVV8c6LTna1wI5L1_uuaKC0jyE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="services">
+<div class="max-w-container-max mx-auto">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Expertise</h2>
+<div class="w-16 h-1 bg-primary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 group">
+<div class="w-14 h-14 rounded-full bg-surface-variant flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined text-[32px]">animation</span>
+</div>
+<h3 class="font-headline-md text-[24px] text-on-surface mb-4">2D/3D Animation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Fluid, physics-defying animations that bring abstract concepts to life with meticulous attention to pacing and visual rhythm.
+                    </p>
+</div>
+<!-- Service 2 -->
+<div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 group">
+<div class="w-14 h-14 rounded-full bg-surface-variant flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined text-[32px]">draw</span>
+</div>
+<h3 class="font-headline-md text-[24px] text-on-surface mb-4">Logo Animation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Dynamic brand reveals that transform static identities into memorable kinetic experiences, leaving a lasting impact.
+                    </p>
+</div>
+<!-- Service 3 -->
+<div class="glass-card p-8 rounded-xl hover:-translate-y-2 transition-transform duration-300 group">
+<div class="w-14 h-14 rounded-full bg-surface-variant flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-surface transition-colors">
+<span class="material-symbols-outlined text-[32px]">movie_edit</span>
+</div>
+<h3 class="font-headline-md text-[24px] text-on-surface mb-4">Video Editing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        High-contrast, fast-paced editing tailored for modern platforms, ensuring every frame contributes to the narrative momentum.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high/50 z-0"></div>
+<div class="max-w-[800px] mx-auto text-center relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Ready to Start Your Project?</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10">
+                Let's collaborate to bring your vision to life with industry-leading motion design.
+            </p>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary-fixed transition-colors glow-hover inline-flex items-center gap-2">
+                Contact Us
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest text-primary font-body-md text-body-md w-full py-12 border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-8">
+<div class="font-display-xl text-headline-md text-primary opacity-80 hover:opacity-100">
+                PF SMK ALHUDA
+            </div>
+<div class="text-secondary opacity-80 hover:opacity-100">
+                © 2024 PF SMK ALHUDA. Precision in Motion.
+            </div>
+<div class="flex space-x-6">
+<a class="text-secondary hover:text-primary transition-colors hover:text-primary-fixed-dim opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-secondary hover:text-primary transition-colors hover:text-primary-fixed-dim opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-secondary hover:text-primary transition-colors hover:text-primary-fixed-dim opacity-80 hover:opacity-100" href="#">Contact Us</a>
+</div>
+</div>
+</footer>
+</body></html>
